@@ -68,9 +68,11 @@ export default async function HalamanTopik({ params }: Props) {
         <JawabanSingkat>{t.jawabanSingkat}</JawabanSingkat>
       </div>
 
-      <div className="mt-8">
-        <PanduanLangkah id={`${t.materi}/${t.slug}`} langkah={t.langkah} />
-      </div>
+      {t.langkah.length > 0 && (
+        <div className="mt-8">
+          <PanduanLangkah id={`${t.materi}/${t.slug}`} langkah={t.langkah} />
+        </div>
+      )}
 
       {t.checklist.map((c) => (
         <div key={c.judul} className="mt-6">
@@ -82,20 +84,24 @@ export default async function HalamanTopik({ params }: Props) {
         <Isi />
       </div>
 
-      <section className="mt-10" aria-labelledby="judul-dalil">
-        <h2 id="judul-dalil" className="text-2xl font-semibold text-primary">
-          Dalil
-        </h2>
-        <div className="mt-3 space-y-4">
-          {t.dalil.map((d) => (
-            <Dalil key={d.rujukan} dalil={d} />
-          ))}
-        </div>
-      </section>
+      {t.dalil.length > 0 && (
+        <section className="mt-10" aria-labelledby="judul-dalil">
+          <h2 id="judul-dalil" className="text-2xl font-semibold text-primary">
+            Dalil
+          </h2>
+          <div className="mt-3 space-y-4">
+            {t.dalil.map((d) => (
+              <Dalil key={d.rujukan} dalil={d} />
+            ))}
+          </div>
+        </section>
+      )}
 
-      <div className="mt-10">
-        <Kuis soal={t.kuis} />
-      </div>
+      {t.kuis.length > 0 && (
+        <div className="mt-10">
+          <Kuis soal={t.kuis} />
+        </div>
+      )}
 
       <section className="mt-10" aria-labelledby="judul-rujukan">
         <h2 id="judul-rujukan" className="text-2xl font-semibold text-primary">

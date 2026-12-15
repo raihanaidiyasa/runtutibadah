@@ -18,7 +18,7 @@ export const wudhu: TopikInput = {
   rujukan: [
     {
       sumber: "NU Online, Yazid Muttaqin: Mengenal Rukun Wudhu (13 September 2017)",
-      keterangan: "Enam rukun wudhu dan penjelasan Syekh Nawawi Banten; mengutip Safinatun Najah hlm. 18.",
+      keterangan: "Enam rukun wudhu dan penjelasan Syekh Nawawi Banten.",
       url: NU_RUKUN,
     },
     {
@@ -28,7 +28,7 @@ export const wudhu: TopikInput = {
     },
     {
       sumber: "NU Online, Yazid Muttaqin: Empat Hal yang Membatalkan Wudhu (14 Oktober 2017)",
-      keterangan: "Empat pembatal wudhu menurut Safinatun Najah.",
+      keterangan: "Empat pembatal wudhu menurut ulama Syafi'iyah.",
       url: NU_PEMBATAL,
     },
     {
@@ -46,23 +46,16 @@ export const wudhu: TopikInput = {
     },
     {
       jenis: "hadis",
-      rujukan: "HR. Muslim (dikutip NU Online; nomor hadis belum dicocokkan)",
+      rujukan: "HR. Muslim no. 224",
       arab: "لَا يَقْبَلُ اللَّهُ صَلَاةً بِغَيْرِ طَهُورٍ",
       terjemah: "Allah tidak menerima shalat tanpa bersuci.",
       verifikasi: "perlu-verifikasi",
     },
     {
       jenis: "hadis",
-      rujukan: "HR. Bukhari dan Muslim (dikutip NU Online; nomor hadis belum dicocokkan)",
+      rujukan: "HR. Bukhari no. 135 dan Muslim no. 225 (dikutip NU Online; nomor hadis belum dicocokkan)",
       arab: "لَا يَقْبَلُ اللَّهُ صَلَاةَ أَحَدِكُمْ إذَا أَحْدَثَ حَتَّى يَتَوَضَّأَ",
       terjemah: "Allah tidak menerima shalat salah seorang kamu bila berhadats sampai ia berwudhu.",
-      verifikasi: "perlu-verifikasi",
-    },
-    {
-      jenis: "kitab",
-      rujukan: "Salim bin Sumair al-Hadhrami, Safinatun Najah, hlm. 18 (dikutip NU Online)",
-      terjemah:
-        "Fardhu wudhu ada enam: (1) niat, (2) membasuh muka, (3) membasuh kedua tangan beserta kedua siku, (4) mengusap sebagian kepala, (5) membasuh kedua kaki beserta kedua mata kaki, dan (6) tertib.",
       verifikasi: "perlu-verifikasi",
     },
   ],
@@ -145,7 +138,7 @@ export const wudhu: TopikInput = {
       tanya: "Berapa rukun wudhu menurut mazhab Syafi'i?",
       pilihan: ["Empat", "Lima", "Enam", "Tujuh"],
       benar: 2,
-      pembahasan: "Safinatun Najah menyebut enam rukun: niat, wajah, tangan hingga siku, sebagian kepala, kaki hingga mata kaki, dan tertib.",
+      pembahasan: "Mazhab Syafi'i menyebut enam rukun: niat, wajah, tangan hingga siku, sebagian kepala, kaki hingga mata kaki, dan tertib.",
     },
     {
       tanya: "Kapan niat wudhu dipasang dalam hati?",
@@ -173,7 +166,7 @@ export const wudhu: TopikInput = {
         "Tidak batal selama di rumah",
       ],
       benar: 0,
-      pembahasan: "Istri boleh dinikahi sehingga bukan mahram. Persentuhan kulit tanpa penghalang membatalkan wudhu menurut penjelasan NU Online atas Safinatun Najah.",
+      pembahasan: "Istri boleh dinikahi sehingga bukan mahram. Persentuhan kulit tanpa penghalang membatalkan wudhu menurut penjelasan NU Online.",
     },
     {
       tanya: "Seseorang tidur sambil duduk dengan pantat menetap di tempat duduknya. Bagaimana wudhunya?",

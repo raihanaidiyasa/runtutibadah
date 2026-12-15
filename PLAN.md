@@ -23,7 +23,7 @@
 - `lib/`: skema, SEO, rumus zakat (fungsi murni), `nisab.ts` (nilai, sumber, tanggal berlaku).
 
 ## Daftar halaman topik
-- **thaharah:** macam-air, najis-dan-cara-menyucikan, istinja, wudhu, tayamum, mandi-wajib, haid-nifas-istihadhah
+- **thaharah:** najis-dan-cara-menyucikan, istinja, wudhu, tayamum, mandi-wajib, haid-nifas-istihadhah
 - **shalat-wajib:** syarat-dan-rukun, tata-cara-dan-bacaan, sujud-sahwi, shalat-berjamaah, shalat-jumat, jamak-dan-qashar, shalat-orang-sakit
 - **shalat-sunnah:** rawatib, tahajud, witir, tarawih, dhuha, istikharah, idul-fitri-dan-idul-adha, gerhana, istisqa
 - **zakat:** zakat-fitrah, emas-dan-perak, perdagangan, pertanian, peternakan, penghasilan, delapan-asnaf, kalkulator
@@ -35,7 +35,7 @@
 ## Sumber dan aturan isi
 - **Al-Qur'an:** Qur'an Kemenag (teks dan terjemahan).
 - **Hadis:** sunnah.com, dengan nama kitab, nomor, dan derajat hadis.
-- **Fikih Syafi'i:** Safinatun Najah, Fathul Qarib, Minhajuth Thalibin, al-Majmu'; NU Online sebagai penjelas berbahasa Indonesia.
+- **Fikih Syafi'i:** NU Online (berbahasa Indonesia, merujuk kitab-kitab Syafi'iyah). Safinatun Najah tidak dicantumkan sebagai rujukan (keputusan pemilik proyek).
 - **Haji:** buku manasik resmi. Edisi 2026 terbit dari Kementerian Haji dan Umrah; edisi 2024 tersedia di situs Kemenag DKI.
 - **Zakat:** BAZNAS. **Penyembelihan:** Fatwa MUI No. 12 Tahun 2009.
 - Buka sumber sebelum mengutip. Jangan menulis ayat, hadis, nomor, atau halaman dari ingatan. Bila sumber tidak dapat dibuka, tulis `PERLU VERIFIKASI` dan catat di `TINJAUAN.md`.

@@ -17,7 +17,7 @@ export const dalilSchema = z.object({
 
 export const bacaanSchema = z.object({
   judul: z.string().min(1),
-  arab: z.string().min(1),
+  arab: z.string().min(1).optional(),
   latin: z.string().min(1),
   arti: z.string().min(1),
 });

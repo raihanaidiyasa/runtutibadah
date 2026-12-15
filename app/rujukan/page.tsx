@@ -10,7 +10,7 @@ export const metadata = buatMetadata({
 const SUMBER = [
   "Al-Qur'an dan terjemahannya: Qur'an Kemenag",
   "Hadis: sunnah.com, dengan nama kitab, nomor, dan derajat",
-  "Fikih Syafi'i: Safinatun Najah, Fathul Qarib, Minhajuth Thalibin, al-Majmu'",
+  "Fikih Syafi'i: artikel fikih NU Online yang merujuk kitab-kitab Syafi'iyah",
   "Haji dan umrah: buku manasik resmi Kementerian Haji dan Umrah",
   "Zakat: BAZNAS",
   "Penyembelihan: Fatwa MUI No. 12 Tahun 2009",

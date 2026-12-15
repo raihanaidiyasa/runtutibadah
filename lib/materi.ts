@@ -9,7 +9,6 @@ export const DAFTAR_MATERI: Materi[] = [
     judul: "Thaharah",
     ringkas: "Bersuci: air, najis, wudhu, tayamum, mandi wajib, dan haid.",
     topik: [
-      t("macam-air", "Macam-macam Air"),
       t("najis-dan-cara-menyucikan", "Najis dan Cara Menyucikannya"),
       t("istinja", "Istinja"),
       t("wudhu", "Wudhu"),
