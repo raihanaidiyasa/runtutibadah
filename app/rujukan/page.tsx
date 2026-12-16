@@ -1,5 +1,6 @@
 import { buatMetadata } from "@/lib/seo";
 import { SITE } from "@/lib/site";
+import { KepalaHalaman, Kontainer } from "@/components/KepalaHalaman";
 
 export const metadata = buatMetadata({
   judul: "Rujukan",
@@ -19,12 +20,16 @@ const SUMBER = [
 export default function Rujukan() {
   return (
     <>
-      <h1 className="text-3xl font-bold text-primary">Rujukan</h1>
-      <ul className="mt-4 list-disc space-y-1 pl-6">
-        {SUMBER.map((s) => (
-          <li key={s}>{s}</li>
-        ))}
-      </ul>
+      <KepalaHalaman label="Sumber" judul="Rujukan" breadcrumb={[{ nama: "Beranda", path: "/" }, { nama: "Rujukan", path: "/rujukan" }]} />
+      <Kontainer>
+        <div className="max-w-3xl">
+        <ul className="list-disc space-y-1 pl-6">
+          {SUMBER.map((s) => (
+            <li key={s}>{s}</li>
+          ))}
+        </ul>
+        </div>
+      </Kontainer>
     </>
   );
 }

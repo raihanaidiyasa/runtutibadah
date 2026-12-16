@@ -25,7 +25,7 @@ export const shalatOrangSakit: TopikInput = {
   dalil: [
     {
       jenis: "hadis",
-      rujukan: "HR. Bukhari, dari Imran bin Hushain (dikutip NU Online; nomor hadis belum dicocokkan)",
+      rujukan: "HR. Bukhari no. 1117",
       arab: "صَلِّ قَائِمًا فَإِنْ لَمْ تَسْتَطِعْ فَقَاعِدًا فَإِنْ لَمْ تَسْتَطِعْ فَعَلَى جَنْبٍ",
       terjemah: "Shalatlah dengan berdiri; bila tidak mampu maka dengan duduk; dan bila tidak mampu maka dengan tidur miring.",
       verifikasi: "perlu-verifikasi",

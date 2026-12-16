@@ -1,37 +1,155 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #14532d;
-  --color-primary-soft: #1f6b3c;
-  --color-cream: #faf6ec;
-  --color-surface: #fffdf7;
-  --color-gold: #b8893a;
-  --color-ink: #1c1917;
-  --color-muted: #57534e;
-  --color-line: #e7dfc9;
+  /* Palet gelap bernuansa Islami */
+  --color-night: #07141a;
+  --color-charcoal: #101f24;
+  --color-ivory: #f5f3ed;
+  --color-mist: #a8b0ac;
+  --color-paper: #f7f6f1;
+  --color-emerald: #1b7557;
+  --color-emerald-glow: #3db48c;
+  --color-gold: #c8a96b;
+  --color-gold-deep: #8a6a2b;
+
+  /* Token yang dipakai komponen bacaan (latar terang) */
+  --color-primary: #176148;
+  --color-primary-soft: #1b7557;
+  --color-cream: #f7f6f1;
+  --color-surface: #fdfcf8;
+  --color-ink: #14201f;
+  --color-muted: #55605c;
+  --color-line: #e2ddcd;
   --color-danger: #b91c1c;
+
   --font-sans: var(--font-sans-app), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-serif-app), Georgia, "Times New Roman", serif;
   --font-arab: var(--font-arab-app), "Traditional Arabic", serif;
 }
 
+/* Satu token untuk semua judul; beranda menggantinya lewat .tema-beranda. */
+:root {
+  --font-judul: var(--font-sans);
+  --berat-judul: 700;
+  --spasi-judul: -0.02em;
+}
+
+.tema-beranda {
+  --font-judul: var(--font-serif);
+  --berat-judul: 600;
+  --spasi-judul: normal;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-judul);
+  font-weight: var(--berat-judul);
+  letter-spacing: var(--spasi-judul);
+  scroll-margin-top: 6rem;
+}
+
 html {
-  background: var(--color-cream);
+  background: var(--color-night);
   color: var(--color-ink);
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
   font-family: var(--font-sans);
   line-height: 1.7;
+  background: var(--color-paper);
 }
 
 :focus-visible {
-  outline: 3px solid var(--color-gold);
+  outline: 3px solid var(--color-emerald);
   outline-offset: 2px;
+}
+
+/* Fokus pada latar gelap memakai emas agar kontras */
+.gelap :focus-visible {
+  outline-color: var(--color-gold);
+}
+
+/* Pola geometris bintang segi delapan, sangat halus */
+.pola-islami {
+  position: relative;
+  isolation: isolate;
+}
+
+.pola-islami::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23C8A96B' stroke-opacity='.16' stroke-width='1'%3E%3Crect x='12' y='12' width='40' height='40'/%3E%3Crect x='12' y='12' width='40' height='40' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 72px 72px;
+}
+
+@keyframes naik {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cahaya {
+  0%,
+  100% {
+    opacity: 0.75;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.muncul {
+  animation: naik 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.berkedip {
+  animation: cahaya 5s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
+  .muncul,
+  .berkedip {
+    animation: none;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+progress {
+  appearance: none;
+  overflow: hidden;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--color-line);
+}
+
+progress::-webkit-progress-bar {
+  background: var(--color-line);
+}
+
+progress::-webkit-progress-value {
+  background: var(--color-emerald);
+  transition: width 0.4s ease;
+}
+
+progress::-moz-progress-bar {
+  background: var(--color-emerald);
 }

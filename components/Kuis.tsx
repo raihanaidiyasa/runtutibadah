@@ -9,7 +9,7 @@ export function Kuis({ soal }: { soal: Topik["kuis"] }) {
   const benar = soal.filter((s, i) => jawab[i] === s.benar).length;
 
   return (
-    <section aria-labelledby="judul-kuis">
+    <section aria-labelledby="judul-kuis" className="rounded-2xl border border-line bg-white p-5 shadow-sm">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 id="judul-kuis" className="text-2xl font-semibold text-primary">
           Uji pemahaman
@@ -37,7 +37,7 @@ export function Kuis({ soal }: { soal: Topik["kuis"] }) {
                 <legend className="font-semibold">
                   {i + 1}. {s.tanya}
                 </legend>
-                <div className="mt-2 space-y-2">
+                <div className="mt-2 grid gap-2 sm:grid-cols-2">
                   {s.pilihan.map((p, j) => {
                     const gaya = !sudah
                       ? "border-line bg-surface hover:border-gold"
@@ -59,7 +59,7 @@ export function Kuis({ soal }: { soal: Topik["kuis"] }) {
                           onChange={() => setJawab((a) => ({ ...a, [i]: j }))}
                           className="mt-1.5 size-4 accent-primary"
                         />
-                        <span>{p}</span>
+                        <span className="min-w-0 break-words">{p}</span>
                       </label>
                     );
                   })}

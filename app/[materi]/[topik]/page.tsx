@@ -5,7 +5,8 @@ import { getMateri } from "@/lib/materi";
 import { getTopik, semuaTopik } from "@/lib/content";
 import { buatMetadata, jsonLdArtikel } from "@/lib/seo";
 import { SITE } from "@/lib/site";
-import { Breadcrumb } from "@/components/Breadcrumb";
+import { KepalaHalaman } from "@/components/KepalaHalaman";
+import { DetailMateri } from "@/components/DetailMateri";
 import { JsonLd } from "@/components/JsonLd";
 import { JawabanSingkat } from "@/components/JawabanSingkat";
 import { PanduanLangkah } from "@/components/PanduanLangkah";
@@ -44,21 +45,22 @@ export default async function HalamanTopik({ params }: Props) {
   const tanggal = new Intl.DateTimeFormat("id-ID", { dateStyle: "long" }).format(new Date(t.diperbarui));
 
   return (
-    <article>
+    <>
       <JsonLd data={jsonLdArtikel({ judul: t.judul, deskripsi: t.deskripsi, path, diperbarui: t.diperbarui })} />
-      <Breadcrumb
-        items={[
+      <KepalaHalaman
+        label={m.judul}
+        judul={t.judul}
+        ikon={m.slug}
+        breadcrumb={[
           { nama: "Beranda", path: "/" },
           { nama: m.judul, path: `/${m.slug}` },
           { nama: t.judul, path },
         ]}
+        ringkas={`Diperbarui ${tanggal} · Rujukan: mazhab Syafi'i · ${SITE.name}`}
       />
-      <h1 className="mt-4 text-3xl font-bold text-primary">{t.judul}</h1>
-      <p className="mt-1 text-sm text-muted">
-        Diperbarui {tanggal} · Rujukan: mazhab Syafi&apos;i · {SITE.name}
-      </p>
+      <DetailMateri materi={m} aktif={t.slug} rujukan={t.rujukan}>
       {t.status === "draf" && (
-        <p role="note" className="mt-4 rounded-lg border border-gold bg-surface p-3 text-sm">
+        <p role="note" className="rounded-lg border border-gold bg-surface p-3 text-sm">
           <strong>Draf.</strong> Materi ini belum ditinjau oleh pengelola dan tidak diindeks mesin pencari.
           Jangan dijadikan satu-satunya pegangan.
         </p>
@@ -137,6 +139,7 @@ export default async function HalamanTopik({ params }: Props) {
           </ul>
         </nav>
       )}
-    </article>
+      </DetailMateri>
+    </>
   );
 }
